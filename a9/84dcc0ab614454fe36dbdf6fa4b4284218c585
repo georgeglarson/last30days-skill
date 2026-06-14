@@ -1,0 +1,21 @@
+skills/last30days/scripts/lib/env.py
+  s_917d2a695c7fbb::t_957c6c4094b058 164-195
+  s_917d2a695c7fbb::t_d541b4ea05af89 49-57
+  s_917d2a695c7fbb::t_6758991c237efb 335-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "a984dcc0ab614454fe36dbdf6fa4b4284218c585",
+  "prompts": {},
+  "sessions": {
+    "s_917d2a695c7fbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a3be1d4e-f71e-456f-be1b-c3b2cba07ac9",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "george larson <george.g.larson@gmail.com>"
+    }
+  }
+}
