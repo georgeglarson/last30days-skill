@@ -1,0 +1,51 @@
+CONFIGURATION.md
+  s_6d7e81ee151229::t_b82536f03eb1a1 96-100,105-121,124-130
+  s_6d7e81ee151229::t_c58ad8e00f95b8 122-123
+  s_6d7e81ee151229::t_2e529f74db6d2f 101-104
+skills/last30days/scripts/setup-pass.sh
+  s_6d7e81ee151229::t_72d22194cb240d 2-59,66-114,122-131
+  s_6d7e81ee151229::t_97fb1baf345dd8 115-121
+  s_6d7e81ee151229::t_4a415682586012 60-65
+  s_6d7e81ee151229::t_c6ccda7d6bdcfb 1
+tests/test_env_keychain.py
+  s_6d7e81ee151229::t_2ded0fc56e9c39 111-113
+skills/last30days/scripts/lib/env.py
+  s_6d7e81ee151229::t_a7759620be4859 189
+  s_6d7e81ee151229::t_cd30309bef47c1 49
+  s_917d2a695c7fbb::t_d541b4ea05af89 57
+  s_6d7e81ee151229::t_2c42b0cb4229d7 164,167-175,184,187,198-199
+  s_6d7e81ee151229::t_5e606dc220ccde 342-356
+  s_917d2a695c7fbb::t_6758991c237efb 357
+  s_6d7e81ee151229::t_988ac5ed742cc5 436-437
+  s_6d7e81ee151229::t_a2e8acc1bd9e02 50-56
+  s_917d2a695c7fbb::t_957c6c4094b058 165-166,176-183,185-186,188,190-191,200-202
+  s_6d7e81ee151229::t_5855afbd7d98cd 192-197
+tests/test_env_pass.py
+  s_6d7e81ee151229::t_63a65b6afd9504 1-90,108-174,214-244
+  s_6d7e81ee151229::t_46aded90ad301d 177-213
+  s_6d7e81ee151229::t_9b7cea8c87a226 91-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "2e8cc31c15c894df04948e4d2fa22588cf4488e1",
+  "prompts": {},
+  "sessions": {
+    "s_6d7e81ee151229": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e4fb0987-651b-412a-aeab-27ba71b626c2",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": null
+    },
+    "s_917d2a695c7fbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a3be1d4e-f71e-456f-be1b-c3b2cba07ac9",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "george larson <george.g.larson@gmail.com>"
+    }
+  }
+}
