@@ -1,0 +1,41 @@
+tests/test_env_pass.py
+  s_6d7e81ee151229::t_63a65b6afd9504 1-190
+skills/last30days/scripts/lib/env.py
+  s_917d2a695c7fbb::t_d541b4ea05af89 56
+  s_6d7e81ee151229::t_2c42b0cb4229d7 163,166-174,183,186,191-192
+  s_917d2a695c7fbb::t_957c6c4094b058 164-165,175-182,184-185,187-190,193-195
+  s_917d2a695c7fbb::t_6758991c237efb 341
+  s_6d7e81ee151229::t_cd30309bef47c1 49-55
+  s_6d7e81ee151229::t_988ac5ed742cc5 420-421
+  s_6d7e81ee151229::t_fdc2653d5a63a1 335-340
+CONFIGURATION.md
+  s_6d7e81ee151229::t_b82536f03eb1a1 96-126
+tests/test_env_keychain.py
+  s_6d7e81ee151229::t_2ded0fc56e9c39 111-113
+skills/last30days/scripts/setup-pass.sh
+  s_6d7e81ee151229::t_72d22194cb240d 1-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "b2fd2a4a38120dd13f1f4ba4218b48a9f09ef760",
+  "prompts": {},
+  "sessions": {
+    "s_6d7e81ee151229": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e4fb0987-651b-412a-aeab-27ba71b626c2",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": null
+    },
+    "s_917d2a695c7fbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a3be1d4e-f71e-456f-be1b-c3b2cba07ac9",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "george larson <george.g.larson@gmail.com>"
+    }
+  }
+}
